@@ -1,0 +1,12 @@
+﻿@page "/"
+@inject NavigationManager navigationManager
+
+	<Splash></Splash>
+
+@code {
+	protected override async Task OnInitializedAsync()
+	{
+		await Task.Delay(4500);
+		navigationManager.NavigateTo("/chat", forceLoad: true);
+	}
+}
